@@ -1,0 +1,9 @@
+pandas
+numpy
+yfinance
+scikit-learn
+streamlit
+joblib
+requests
+lxml
+PyGithub
